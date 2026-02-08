@@ -1,0 +1,30 @@
+{
+  "name": "KitchenOwl",
+  "package": "xyz.mxue.kitchenowl",
+  "description": "KitchenOwl 是一款智能的自托管购物清单和食谱管理器。在购物前，您可以轻松将商品添加到购物清单中。您还可以创建食谱并获得有关您想烹饪什么的建议。跟踪您的开支，这样您就可以知道您花了多少钱。",
+  "homepage": "https://github.com/TomBursch/kitchenowl",
+  "author": "TomBursch",
+  "app_features": [],
+  "subdomain": "kitchenowl",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "kitchenowl_9000_8080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_tombursch_kitchenowl_v0.6.10": {
+    "originalImage": "tombursch/kitchenowl:v0.6.10",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/tombursch/kitchenowl:60d491c59c329c34",
+    "timestamp": "2025-03-05T15:16:35.656Z"
+  },
+  "kitchenowl_volume_/data_action": "emptyDir",
+  "kitchenowl_volume_/data_location": "app_data"
+}

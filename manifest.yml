@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: KitchenOwl
+package: xyz.mxue.kitchenowl
+version: 0.0.1
+description: KitchenOwl
+  是一款智能的自托管购物清单和食谱管理器。在购物前，您可以轻松将商品添加到购物清单中。您还可以创建食谱并获得有关您想烹饪什么的建议。跟踪您的开支，这样您就可以知道您花了多少钱。
+homepage: https://github.com/TomBursch/kitchenowl
+author: TomBursch
+application:
+  subdomain: kitchenowl
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://kitchenowl.xyz.mxue.kitchenowl.lzcapp:8080/
+services:
+  kitchenowl:
+    image: registry.lazycat.cloud/mxuexxmy/tombursch/kitchenowl:60d491c59c329c34
+    environment:
+      - JWT_SECRET_KEY=lazycatcloud
+    binds:
+      - /lzcapp/var/data:/data
